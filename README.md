@@ -1,6 +1,4 @@
-# BLANK-HTML-PAGE
-
-## Blank HTML Page
+# Blank HTML Page
 Modify to make your own page !
 
 ## Page HTML Vide
